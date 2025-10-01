@@ -1,0 +1,147 @@
+ body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #e6f7f1;
+      margin: 0;
+      padding: 0;
+    }
+
+    .app-container {
+      max-width: 400px;
+      margin: 20px auto;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      padding: 20px;
+    }
+
+    /* Header Greeting */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .user-info {
+      display: flex;
+      align-items: center;
+    }
+
+    .user-info img {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      margin-right: 12px;
+    }
+
+    .user-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .user-text .hello {
+      font-size: 14px;
+      color: #444;
+    }
+
+    .user-text .status {
+      font-size: 16px;
+      font-weight: 600;
+      color: #222;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #f2f2f2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Search Bar */
+    .search-bar {
+      margin: 20px 0;
+      display: flex;
+      align-items: center;
+      background: #f5f7f6;
+      border-radius: 12px;
+      padding: 10px 15px;
+    }
+
+    .search-bar input {
+      border: none;
+      outline: none;
+      flex: 1;
+      background: transparent;
+      font-size: 14px;
+    }
+
+    .search-bar span {
+      margin-right: 10px;
+      color: #777;
+      font-size: 16px;
+    }
+
+    /* Section Title */
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .section-header h3 {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .section-header a {
+      font-size: 14px;
+      color: #2bb673;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* Interaction Cards */
+    .interaction {
+      display: flex;
+      align-items: center;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+
+    .interaction img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 12px;
+    }
+
+    .interaction-details {
+      flex: 1;
+    }
+
+    .interaction-details .title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #222;
+    }
+
+    .interaction-details .subtitle {
+      font-size: 13px;
+      color: #888;
+    }
+
+    .interaction-time {
+      background: #e6faf2;
+      color: #0aa06e;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 10px;
+    }
